@@ -1,0 +1,1 @@
+{"name":"Local: domino","url":"c:\\Users\\riajo\\Desktop\\cp\\domino.cpp","tests":[{"id":1796482083957,"input":"5\n3\naba\n4\nabaa\n5\naabac\n4\naaaa\n6\nzzxyzz\n","output":"1\n1\n2\n4\n2\n"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\Users\\riajo\\Desktop\\cp\\domino.cpp","group":"local","local":true}
