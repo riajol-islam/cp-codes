@@ -1,26 +1,25 @@
 #include <bits/stdc++.h>
 using namespace std;
+
 void solve() {
     int n;
     string s;
     cin >> n >> s;
 
-    set<char> distchar(s.begin(), s.end());
-    int k = distchar.size();
-
-    if (k == 1) {
-        cout << n << '\n';
-    } else {
-        cout << k - 1 << '\n';
+    int ans = 1;
+    while (ans < n && s[ans] == s[0]) {
+        ans++;
     }
+
+    cout << ans << '\n';
 }
 
 int main() {
-    
+  
 
-    int r;
-    cin >> r;
-    while (r--) {
+    int t;
+    cin >> t;
+    while (t--) {
         solve();
     }
     return 0;
